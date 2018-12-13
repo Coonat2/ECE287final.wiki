@@ -1,5 +1,5 @@
 # Problem Description
-
+This project was a study in how to apply digital filters to an audio signal. To do this, the audio codec on a DE2-115 FPGA board was used. To apply the filters, a series of buffers were used to grab and store digital audio signals. These signals were then manipulated using different algorithms that result in the desired filters. The desired filters in this case were highpass, lowpass, comb, and a moving average filters.
 
 # BACKGROUND INFORMATION
 
